@@ -1,0 +1,12 @@
+parameters:
+    level: 8
+    paths:
+        - src
+    treatPhpDocTypesAsCertain: false
+    ignoreErrors:
+        # PHP converts an overflowing int operation to float. PHPStan keeps the int type.
+        - identifier: function.impossibleType
+          path: src/Engine.php
+        # Column indexes are checked against the sentinel before they are used as offsets.
+        - identifier: offsetAccess.notFound
+          path: src/Engine.php

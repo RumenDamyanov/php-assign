@@ -1,0 +1,15 @@
+vendor/
+coverage/
+composer.lock
+.vscode/
+.DS_Store
+.phpunit.result.cache
+coverage.xml
+/build/
+/wiki/
+/.ai/
+/.cursor/
+/.idea/
+.phpunit.cache/
+.phpstan.cache/
+.phpcs-cache

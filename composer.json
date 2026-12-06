@@ -1,0 +1,74 @@
+{
+    "name": "rumenx/php-assign",
+    "description": "Hungarian, Jonker-Volgenant, auction, and greedy solvers for the assignment problem.",
+    "type": "library",
+    "homepage": "https://github.com/RumenDamyanov/php-assign",
+    "keywords": [
+        "php",
+        "assignment",
+        "hungarian",
+        "matching",
+        "optimization"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Rumen Damyanov",
+            "email": "contact@rumenx.com",
+            "role": "Developer",
+            "homepage": "https://rumenx.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/RumenDamyanov/php-assign/issues",
+        "source": "https://github.com/RumenDamyanov/php-assign",
+        "wiki": "https://github.com/RumenDamyanov/php-assign/wiki"
+    },
+    "funding": [
+        {
+            "type": "liberapay",
+            "url": "https://liberapay.com/RumenX"
+        }
+    ],
+    "require": {
+        "php": ">=8.3"
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.0",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^12.0",
+        "squizlabs/php_codesniffer": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Rumenx\\PhpAssign\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Rumenx\\PhpAssign\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "coverage": "pest --coverage",
+        "analyze": "phpstan analyse --configuration=phpstan.neon",
+        "style": "phpcs --standard=phpcs.xml src tests",
+        "style-fix": "phpcbf --standard=phpcs.xml src tests",
+        "quality": [
+            "@test",
+            "@analyze",
+            "@style"
+        ],
+        "fix": "@style-fix"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        },
+        "sort-packages": true,
+        "optimize-autoloader": true
+    }
+}
