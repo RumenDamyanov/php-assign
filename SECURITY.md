@@ -4,6 +4,7 @@
 
 | Version | PHP | Supported |
 | --- | --- | --- |
+| 0.2.x | 8.4+ | Yes |
 | 0.1.0-beta.1 | 8.3+ | Yes |
 
 ## What this package does

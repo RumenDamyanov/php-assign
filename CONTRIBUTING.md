@@ -9,7 +9,7 @@ Thanks for helping with php-assign.
 3. Install dependencies with `composer install`.
 4. Create a branch for the change.
 
-PHP 8.3 or newer is required.
+PHP 8.4 or newer is required.
 
 ## Tests and checks
 
